@@ -1,0 +1,595 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* =========================
+BODY
+========================= */
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+
+    background:
+    linear-gradient(
+        135deg,
+        #020617,
+        #0f172a,
+        #1e293b
+    );
+
+    color: white;
+
+    min-height: 100vh;
+
+    overflow-x: hidden;
+
+    animation: fundo 10s infinite alternate;
+}
+
+/* FUNDO ANIMADO */
+
+@keyframes fundo{
+
+    0%{
+        background-position: left;
+    }
+
+    100%{
+        background-position: right;
+    }
+
+}
+
+/* =========================
+HEADER
+========================= */
+
+header{
+    text-align: center;
+
+    padding: 60px 20px;
+
+    background:
+    linear-gradient(
+        90deg,
+        #2563eb,
+        #1d4ed8,
+        #3b82f6
+    );
+
+    position: relative;
+
+    overflow: hidden;
+
+    box-shadow:
+    0 10px 30px rgba(0,0,0,0.4);
+}
+
+/* brilho passando */
+
+header::before{
+
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+    left: -120%;
+
+    width: 100%;
+    height: 100%;
+
+    background:
+    linear-gradient(
+        120deg,
+        transparent,
+        rgba(255,255,255,0.25),
+        transparent
+    );
+
+    animation: brilho 5s infinite;
+}
+
+@keyframes brilho{
+
+    100%{
+        left: 130%;
+    }
+
+}
+
+header h1{
+
+    font-size: 4rem;
+
+    margin-bottom: 10px;
+
+    text-shadow:
+    0 0 15px rgba(255,255,255,0.5);
+
+    animation: subir 1s ease;
+}
+
+.subtitulo{
+
+    font-size: 1.3rem;
+
+    opacity: 0.9;
+
+    animation: subir 1.4s ease;
+}
+
+/* =========================
+MENU
+========================= */
+
+.menu{
+
+    display: flex;
+
+    justify-content: center;
+
+    flex-wrap: wrap;
+
+    gap: 25px;
+
+    padding: 45px 20px;
+}
+
+/* BOTÕES */
+
+.menu button{
+
+    padding: 18px 35px;
+
+    border: none;
+
+    border-radius: 18px;
+
+    background:
+    linear-gradient(
+        135deg,
+        #2563eb,
+        #3b82f6
+    );
+
+    color: white;
+
+    font-size: 1rem;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    position: relative;
+
+    overflow: hidden;
+
+    transition: 0.3s;
+
+    box-shadow:
+    0 10px 25px rgba(37,99,235,0.35);
+}
+
+/* brilho */
+
+.menu button::before{
+
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+    left: -120%;
+
+    width: 100%;
+    height: 100%;
+
+    background:
+    linear-gradient(
+        120deg,
+        transparent,
+        rgba(255,255,255,0.35),
+        transparent
+    );
+
+    transition: 0.5s;
+}
+
+.menu button:hover::before{
+
+    left: 120%;
+}
+
+/* hover */
+
+.menu button:hover{
+
+    transform:
+    translateY(-8px)
+    scale(1.05);
+
+    box-shadow:
+    0 15px 35px rgba(59,130,246,0.55);
+}
+
+/* =========================
+CONTEÚDO
+========================= */
+
+.conteudo{
+
+    display: none;
+
+    width: 92%;
+
+    max-width: 1150px;
+
+    margin: 40px auto;
+
+    animation: aparecer 0.8s ease;
+}
+
+.conteudo h2{
+
+    font-size: 2.8rem;
+
+    text-align: center;
+
+    margin-bottom: 35px;
+
+    color: #60a5fa;
+
+    text-shadow:
+    0 0 15px rgba(96,165,250,0.5);
+}
+
+/* =========================
+CARDS
+========================= */
+
+.card{
+
+    background:
+    rgba(255,255,255,0.08);
+
+    border:
+    1px solid rgba(255,255,255,0.1);
+
+    backdrop-filter: blur(12px);
+
+    padding: 30px;
+
+    border-radius: 25px;
+
+    margin-bottom: 35px;
+
+    transition: 0.4s;
+
+    box-shadow:
+    0 15px 35px rgba(0,0,0,0.35);
+}
+
+.card:hover{
+
+    transform:
+    translateY(-8px);
+
+    box-shadow:
+    0 20px 45px rgba(59,130,246,0.35);
+}
+
+.card h3{
+
+    font-size: 1.7rem;
+
+    color: #93c5fd;
+
+    margin-bottom: 18px;
+}
+
+.card p{
+
+    line-height: 1.8;
+
+    margin-bottom: 16px;
+
+    color: #f1f5f9;
+}
+
+.card ul{
+
+    padding-left: 25px;
+}
+
+.card li{
+
+    margin-bottom: 10px;
+}
+
+/* =========================
+BOTÃO QUIZ
+========================= */
+
+.botao-quiz{
+
+    display: flex;
+
+    justify-content: center;
+
+    margin: 45px 0;
+}
+
+.botao-quiz button{
+
+    padding: 18px 35px;
+
+    border: none;
+
+    border-radius: 18px;
+
+    background:
+    linear-gradient(
+        135deg,
+        #22c55e,
+        #16a34a
+    );
+
+    color: white;
+
+    font-size: 1rem;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+
+    box-shadow:
+    0 12px 30px rgba(34,197,94,0.35);
+}
+
+.botao-quiz button:hover{
+
+    transform:
+    scale(1.06)
+    translateY(-5px);
+
+    box-shadow:
+    0 18px 40px rgba(34,197,94,0.5);
+}
+
+/* =========================
+QUIZ
+========================= */
+
+.quiz{
+
+    background:
+    linear-gradient(
+        135deg,
+        rgba(37,99,235,0.12),
+        rgba(59,130,246,0.18)
+    );
+
+    border:
+    1px solid rgba(255,255,255,0.1);
+
+    padding: 35px;
+
+    border-radius: 25px;
+
+    margin-top: 40px;
+
+    box-shadow:
+    0 15px 40px rgba(0,0,0,0.35);
+
+    animation: aparecer 1s ease;
+}
+
+.quiz h3{
+
+    font-size: 2rem;
+
+    margin-bottom: 25px;
+
+    color: #93c5fd;
+}
+
+.quiz p{
+
+    margin-top: 18px;
+
+    margin-bottom: 10px;
+
+    line-height: 1.7;
+}
+
+/* INPUT */
+
+.quiz input{
+
+    width: 100%;
+
+    padding: 15px;
+
+    border: none;
+
+    border-radius: 14px;
+
+    outline: none;
+
+    margin-bottom: 15px;
+
+    background:
+    rgba(255,255,255,0.12);
+
+    color: white;
+
+    font-size: 1rem;
+
+    transition: 0.3s;
+}
+
+.quiz input:focus{
+
+    transform: scale(1.02);
+
+    background:
+    rgba(255,255,255,0.18);
+
+    box-shadow:
+    0 0 20px rgba(59,130,246,0.4);
+}
+
+/* BOTÃO QUIZ */
+
+.quiz button{
+
+    padding: 12px 25px;
+
+    border: none;
+
+    border-radius: 14px;
+
+    background:
+    linear-gradient(
+        135deg,
+        #2563eb,
+        #3b82f6
+    );
+
+    color: white;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.quiz button:hover{
+
+    transform:
+    translateY(-4px);
+
+    box-shadow:
+    0 10px 20px rgba(59,130,246,0.45);
+}
+
+/* =========================
+LINHAS
+========================= */
+
+hr{
+
+    border: none;
+
+    height: 2px;
+
+    background:
+    linear-gradient(
+        to right,
+        transparent,
+        #3b82f6,
+        transparent
+    );
+
+    margin: 30px 0;
+}
+
+/* =========================
+ANIMAÇÕES
+========================= */
+
+@keyframes aparecer{
+
+    from{
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+@keyframes subir{
+
+    from{
+        opacity: 0;
+        transform: translateY(40px);
+    }
+
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+/* =========================
+RESPONSIVO
+========================= */
+
+@media(max-width: 768px){
+
+    header h1{
+
+        font-size: 2.8rem;
+    }
+
+    .conteudo h2{
+
+        font-size: 2rem;
+    }
+
+
+.quiz{
+    display: none;
+}
+
+
+    .menu{
+
+        flex-direction: column;
+
+        align-items: center;
+    }
+
+    .menu button{
+
+        width: 90%;
+    }
+
+    .card,
+    .quiz{
+
+        padding: 22px;
+    }
+
+}
+.botao-quiz {
+    margin: 20px 0;
+    text-align: center;
+}
+
+.botao-quiz button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 10px;
+    background: #2563eb;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+.botao-quiz button:hover {
+    background: #1d4ed8;
+    transform: scale(1.05);
+}

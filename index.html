@@ -1,0 +1,964 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>CruzaStudy</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <header>
+            <h1>
+             Biologia chata
+            </h1>
+            <p class="subtitulo">
+                Anatomia e fisiologia
+            </p>
+        </header>
+        <section class="menu">
+        <button onclick="abrir('musculacao')">
+            Musculação
+        </button>
+        <button onclick="abrir('ossos')">
+            Ossos
+        </button>
+        <button onclick="abrir('ligamentos')">
+            Ligamentos
+        </button>
+        <button onclick="abrir('reproducao')">
+            Reprodução Feminina
+        </button>
+        </section>
+        <section id="musculacao" class="conteudo">
+            <h2>
+                Sistema Muscular
+            </h2>
+            <div class="card">
+                <h3>
+                    O que é o tecido muscular?
+                </h3>
+                <p>
+                    O tecido muscular é formado por células especializadas chamadas fibras musculares.
+                    Essas células possuem capacidade de contração e relaxamento.
+                </p>
+                <p>
+                    Essa contração ocorre graças à interação entre proteínas chamadas actina e miosina.
+                    Quando estimuladas pelo sistema nervoso (cérebro), essas proteínas deslizam umas sobre as outras, fazendo o músculo se contrair.
+                </p>
+                <p>
+                    Além da movimentação corporal, os  músculos também possuem funções importantes como:
+                </p>
+                <ul>
+                    <li>Manutenção da postura</li>
+                    <li>Produção de calor</li>
+                    <li>Estabilização articular</li>
+                    <li>Proteção de estruturas internas</li>
+                </ul>
+            </div>
+            <div class="card">
+                <h3>
+                    Exemplo
+                </h3>
+                <p>
+                    Quando um jogador sai correndo muito rápido pra disputar uma bola, vários músculos trabalham juntos ao mesmo tempo.
+                </p>
+                <p>
+                    Os músculos da perna ajudam na arrancada e velocidade, enquanto músculos do abdômen ajudam no equilíbrio.
+                </p>
+                <p>
+                    Sem coordenação muscular:
+                </p>
+                <ul>
+                    <li>O jogador perde força</li>
+                    <li>Fica mais lento</li>
+                    <li>Perde estabilidade</li>
+                    <li>Tem mais risco de lesão</li>
+                </ul>
+            </div>
+            <div class="botao-quiz"> <button onclick="irQuiz('quiz-musculacao')"> Ir para as perguntas </button> </div>
+< class="quiz" id="quiz-musculacao" style="display:none;">
+                <h3>
+                    Perguntas
+                </h3>
+                <p>
+                    Quais proteínas participam da contração muscular?
+                </p>
+                <input type="text" id="m1" placeholder="Resposta">
+                <button onclick="corrigir('m1', 'rm1', ['actina', 'miosina'])">
+                    Corrigir
+                </button>
+                <p id="rm1"></p>
+                <p>
+                    O que as fibras musculares conseguem fazer?
+                </p>
+                <input type="text" id="m2" placeholder="Resposta">
+                <button onclick="corrigir('m2', 'rm2', ['contrair'])">
+                    Corrigir
+                </button>
+                <p>
+                    Além do movimento, o que os músculos ajudam a manter?
+                </p>
+                <input type="text" id="m3" placeholder="Resposta">
+                <button onclick="corrigir('m3', 'rm3', ['postura'])">
+                    Corrigir
+                </button>
+                <p id="rm3"></p>
+            </div>
+        </div>
+        </section>
+<section id="ossos" class="conteudo">
+<div class="card">
+  <h2>Sistema Ósseo</h2>
+
+  <p>
+    O sistema ósseo é formado por todos os ossos do corpo humano.
+    Ele serve para sustentar o corpo, proteger órgãos importantes
+    e ajudar nos movimentos.
+  </p>
+
+  <p>
+    Sem os ossos, o corpo não conseguiria ficar em pé,
+    andar, correr ou fazer qualquer movimento.
+  </p>
+<hr>
+  <h3>Crânio</h3>
+
+  <p>
+    O crânio fica na cabeça e protege o cérebro.
+    Ele é formado por vários ossos unidos.
+  </p>
+
+  <p>
+    Essa proteção é muito importante porque o cérebro controla
+    praticamente todo o corpo humano.
+  </p>
+<hr>
+  <h3>Clavícula</h3>
+
+  <p>
+    A clavícula fica entre o peito e o ombro.
+    Ela ajuda na sustentação dos braços e nos movimentos do ombro.
+  </p>
+<hr>
+  <h3>Úmero</h3>
+
+  <p>
+    O úmero é o osso do braço.
+    Ele fica entre o ombro e o cotovelo.
+  </p>
+
+  <p>
+    Esse osso ajuda em movimentos como levantar,
+    empurrar e carregar objetos.
+  </p>
+<hr>
+  <h3>Costelas</h3>
+
+  <p>
+    As costelas ficam na região do tórax.
+    Elas protegem órgãos importantes como o coração e os pulmões.
+  </p>
+
+  <p>
+    Também ajudam na respiração,
+    porque acompanham o movimento do pulmão.
+  </p>
+<hr>
+  <h3>Coluna Vertebral</h3>
+
+  <p>
+    A coluna vertebral fica nas costas.
+    Ela sustenta o corpo e ajuda na postura e equilíbrio.
+  </p>
+
+  <p>
+    Além disso, protege a medula espinhal,
+    que transmite informações do cérebro para o corpo.
+  </p>
+<hr>
+  <h3>Rádio e Ulna</h3>
+
+  <p>
+    São os ossos do antebraço.
+    Ficam entre o cotovelo e a mão.
+  </p>
+
+  <p>
+    Eles ajudam nos movimentos do braço,
+    da mão e do punho.
+  </p>
+<hr>
+  <h3>Fêmur</h3>
+
+  <p>
+    O fêmur é o maior e mais resistente osso do corpo humano.
+    Ele fica na coxa.
+  </p>
+
+  <p>
+    Esse osso suporta boa parte do peso do corpo
+    durante caminhadas, corridas e saltos.
+  </p>
+<hr>
+  <h3>Patela</h3>
+
+  <p>
+    A patela é o osso localizado na frente do joelho.
+    Ela ajuda na proteção da articulação do joelho.
+  </p>
+<hr>
+  <h3>Tíbia e Fíbula</h3>
+
+  <p>
+    Esses ossos ficam na parte inferior da perna.
+  </p>
+
+  <p>
+    A tíbia suporta mais peso,
+    enquanto a fíbula ajuda no equilíbrio e estabilidade.
+  </p>
+<hr>
+  <h3>Ossos dos pés</h3>
+
+  <p>
+    Os pés possuem vários ossos que ajudam na sustentação,
+    equilíbrio e movimentação do corpo.
+  </p>
+
+  <p>
+    Eles são fundamentais para correr,
+    pular e mudar de direção.
+  </p>
+  <hr>
+
+  <h3>Osteoblastos e Osteoclastos</h3>
+
+<p>
+  Os ossos parecem estruturas paradas,
+  mas na verdade estão em constante renovação.
+</p>
+
+<p>
+  Existem células especiais responsáveis por construir
+  e destruir partes do osso.
+</p>
+
+<p>
+  Os osteoblastos são células que constroem o osso.
+  Eles ajudam na formação óssea e na recuperação de fraturas.
+</p>
+
+<p>
+  Já os osteoclastos fazem o contrário:
+  eles destroem partes antigas do osso
+  para que o corpo possa renovar essa estrutura.
+</p>
+
+<p>
+  Esse processo é importante porque mantém os ossos fortes,
+  saudáveis e em constante manutenção.
+</p>
+
+  <h2>Exemplo</h2>
+
+  <p>
+    O sistema ósseo é como a estrutura de um estádio:
+    sem ela, nada fica de pé.
+  </p>
+
+  <p>
+    O fêmur é tipo o Matheus Pereira,
+    porque aguenta muita pressão durante o jogo inteiro.
+  </p>
+
+  <p>
+    A coluna vertebral funciona como o Artur Jorge organizando o time:
+    ela mantém tudo equilibrado e funcionando corretamente.
+  </p>
+
+  <p>
+    As costelas funcionam como a defesa do time,
+    protegendo os órgãos importantes igual o Cássio protegia o gol (sdds).
+  </p>
+
+  <p>
+    Os ossos dos pés são essenciais no futebol,
+    porque sem eles seria impossível chutar,
+    correr ou dominar a bola.
+  </p>
+</div>
+<div class="botao-quiz"> <button onclick="irQuiz('quiz-ossos')"> Ir para as perguntas </button> </div>
+<div class="quiz" id="quiz-ossos" style="display:none;">
+<h3>
+    Perguntas
+</h3>
+<p>
+                Qual mineral é muito importante para os ossos?
+
+            </p>
+
+            <input
+
+                type="text"
+
+                id="o1"
+
+                placeholder="Resposta">
+
+            <button onclick="corrigir('o1', 'ro1', ['calcio'])">
+
+                Corrigir
+
+            </button>
+
+            <p id="ro1"></p>
+
+            <!-- PERGUNTA 2 -->
+
+            <p>
+
+                Qual célula remove partes antigas do osso?
+
+            </p>
+
+            <input
+
+                type="text"
+
+                id="o2"
+
+                placeholder="Resposta">
+
+            <button onclick="corrigir('o2', 'ro2', ['osteoclasto'])">
+
+                Corrigir
+
+            </button>
+
+            <p id="ro2"></p>
+
+            <!-- PERGUNTA 3 -->
+
+            <p>
+
+                O sistema ósseo ajuda em qual função?
+
+            </p>
+
+            <input
+
+                type="text"
+
+                id="o3"
+
+                placeholder="Resposta">
+
+            <button onclick="corrigir('o3', 'ro3', ['sustentar'])">
+
+                Corrigir
+
+            </button>
+
+            <p id="ro3"></p>
+</div>
+</div>
+</section>
+        </div>
+
+    </section>
+
+    <!-- LIGAMENTOS -->
+
+    <section id="ligamentos" class="conteudo">
+
+        <h2>
+
+        Ligamentos
+
+        </h2>
+
+        <div class="card">
+
+            <h3>
+
+                O que são ligamentos?
+
+            </h3>
+
+            <p>
+
+                Ligamentos são estruturas que ligam um osso ao outro.
+
+            </p>
+
+            <p>
+
+                Eles ajudam a manter as articulações estáveis
+
+                e impedem movimentos exagerados.
+
+            </p>
+
+            <p>
+
+                São muito importantes no joelho,
+
+                tornozelo
+
+                e ombro.
+
+            </p>
+
+        </div>
+
+        <div class="card">
+
+            <h3>
+
+                Exemplo
+
+            </h3>
+
+            <p>
+
+                Quando um jogador muda de direção muito rápido,
+
+                os ligamentos ajudam a estabilizar o joelho.
+
+            </p>
+
+            <p>
+
+                O rompimento do LCA
+
+                é uma das lesões mais graves do futebol.
+
+            </p>
+ <h3>
+        Como acontecem as lesões?
+    </h3>
+
+    <p>
+        Os ligamentos podem sofrer estiramentos
+        ou até rompimentos completos.
+    </p>
+
+    <p>
+        Isso geralmente acontece quando a articulação
+        faz um movimento muito brusco
+        ou sai da posição normal.
+    </p>
+
+    <p>
+        No futebol,
+        isso acontece muito em:
+    </p>
+
+    <ul>
+        <li>mudanças rápidas de direção</li>
+        <li>divididas</li>
+        <li>torções</li>
+        <li>quedas</li>
+    </ul>
+
+    <p>
+        O Ligamento Cruzado Anterior (LCA)
+        é um dos mais conhecidos no futebol,
+        porque ele ajuda bastante
+        na estabilidade do joelho.
+    </p>
+    <p>
+        Romper o LCA significa rasgar ou lesionar (parcial ou totalmente) uma das principais estruturas estabilizadoras do joelho, que liga o fêmur à tíbia. Essa lesão costuma ocorrer devido a movimentos bruscos de torção do joelho
+    </p>
+    <p>
+        Quando ele rompe,
+        o jogador sente:
+    </p>
+
+    <ul>
+        <li>dor forte</li>
+        <li>instabilidade</li>
+        <li>dificuldade pra andar</li>
+        <li>inchaço</li>
+    </ul>
+
+</div>
+        </div>
+        <div class="botao-quiz"> <button onclick="irQuiz('quiz-ligamentos')"> Ir para as perguntas </button> </div>
+
+        <!-- QUIZ -->
+
+<div class="quiz" id="quiz-ligamentos" style="display:none;">
+
+            <h3>
+
+                Perguntas
+
+            </h3>
+
+            <!-- PERGUNTA 1 -->
+
+            <p>
+
+                O que os ligamentos ligam?
+
+            </p>
+
+            <input
+
+                type="text"
+
+                id="l1"
+
+                placeholder="Resposta">
+
+            <button onclick="corrigir('l1', 'rl1', ['ossos'])">
+
+                Corrigir
+
+            </button>
+
+            <p id="rl1"></p>
+
+            <!-- PERGUNTA 2 -->
+
+            <p>
+
+                Qual articulação é muito afetada no futebol?
+
+            </p>
+
+            <input
+
+                type="text"
+
+                id="l2"
+
+                placeholder="Resposta">
+
+            <button onclick="corrigir('l2', 'rl2', ['joelho'])">
+
+                Corrigir
+
+            </button>
+
+            <p id="rl2"></p>
+
+            <!-- PERGUNTA 3 -->
+
+            <p>
+
+                Qual lesão é muito grave no futebol?
+
+            </p>
+
+            <input
+
+                type="text"
+
+                id="l3"
+
+                placeholder="Resposta">
+
+            <button onclick="corrigir('l3', 'rl3', ['LCA'])">
+
+                Corrigir
+
+            </button>
+
+            <p id="rl3"></p>
+
+        </div>
+    </div>
+    </section>
+
+    <!-- REPRODUÇÃO -->
+
+    <section id="reproducao" class="conteudo">
+
+        <h2>
+
+            Reprodução Feminina
+
+        </h2>
+
+        <div class="card">
+
+            <h3>
+
+                Ciclo menstrual
+
+            </h3>
+
+            <p>
+
+                O ciclo menstrual dura em média 28 dias
+
+                e é controlado por hormônios.
+
+            </p>
+
+            <p>
+
+                Os principais hormônios são:
+
+                FSH (Hormônio Folículo-Estimulante, produzido pela glândula hipófise. Ele é fundamental para a fertilidade e reprodução. Ele estimula os ovários a desenvolverem os folículos (onde os óvulos amadurecem) a cada ciclo menstrual.),
+</p>
+<hr>
+<p>
+                LH: O Hormônio Luteinizante (LH) é uma substância produzida pela glândula hipófise, essencial para a reprodução.
+                Ele atinge seu nível mais alto no meio do ciclo menstrual para liberar o óvulo. Ajuda também a produzir estrogênio e progesterona.
+Níveis Altos de LH podem indicar:Menopausa, Síndrome dos Ovários Policísticos (SOP) ou problemas de ovulação.
+           Níveis Baixos de LH podem indicar:Problemas no hipotálamo ou na hipófise (como hipogonadismo hipogonadotrófico), estresse excessivo ou desnutrição.
+</p>
+<hr>
+<p>
+                Estrogênio: é o principal hormônio sexual feminino, produzido primariamente pelos ovários, glândulas suprarrenais e tecido adiposo. Ele é fundamental para o desenvolvimento das características sexuais, regulação do ciclo menstrual e saúde geral do organismo.
+</p>
+<h3>
+Funções Principais </h3>
+Sistema Reprodutivo: Regula o ciclo menstrual, prepara o útero para a gravidez e auxilia na ovulação.
+Saúde Óssea: Ajuda a fixar o cálcio nos ossos, prevenindo a osteoporose.
+Saúde Cardiovascular: Auxilia na manutenção de níveis saudáveis de colesterol.
+Bem-estar Geral: Atua na saúde da pele (elasticidade e hidratação), humor, sono e memória.
+    </p>
+    <p>
+Tipos de Estrogênio: Existem três tipos principais produzidos naturalmente pelo corpo humano:
+Estradiol (E2): É a forma mais potente e abundante durante a idade fértil.
+Estrona (E1): O principal tipo produzido pelo corpo após a menopausa.
+Estriol (E3): Produzido em maiores quantidades durante a gravidez.
+    </p>
+    <hr>
+    <p>
+            Progesterona: é um hormônio fundamental produzido principalmente pelos ovários, placenta e glândulas adrenais. Ela é essencial para regular o ciclo menstrual, preparar o endométrio para a gestação e sustentar a gravidez. Além da reprodução, atua no metabolismo, no humor e na saúde óssea e cardiovascular.
+            </p>
+            <p>
+                <h3>
+                    Principais funções e benefícios
+                </h3>
+                Ciclo Menstrual: Atua na segunda fase do ciclo, tornando o útero receptivo para a implantação de um embrião.
+                Gestação: Previne contrações uterinas precoces e auxilia no desenvolvimento das glândulas mamárias.
+                Menopausa: Na reposição hormonal, protege o endométrio e auxilia no alívio de sintomas.
+                Saúde Sistêmica: Ajuda na manutenção da massa óssea, reduz a retenção de líquidos e age no sistema nervoso, melhorando o humor e o sono.
+            </p>
+        </div>
+
+        <div class="card">
+
+            <h3>
+
+                Exemplo
+
+            </h3>
+
+            <p>
+
+                O ciclo menstrual funciona como uma temporada de futebol.
+
+            </p>
+
+            <p>
+
+                Cada hormônio possui uma função,
+
+                igual cada jogador possui uma função dentro do time.
+
+            </p>
+            <p>
+
+<b>FSH:</b>
+
+O FSH funciona como o técnico das categorias de base.
+
+Ele treina os “jogadores promissores” (folículos)
+
+até que um deles fique pronto para entrar em campo.
+
+</p>
+
+<hr>
+
+<p>
+
+<b>LH:</b>
+
+O LH é como o técnico dando o sinal para o atacante entrar em campo no momento decisivo.
+Quando ele aumenta muito (pico de LH), ele “autoriza a jogada” e acontece a ovulação.
+
+</p>
+
+<p>
+
+Se o LH estiver muito alto, é como um time bagunçado acelerando o jogo sem controle.
+
+</p>
+
+<p>
+
+Se estiver muito baixo, é como um técnico que não consegue passar instruções para o elenco.
+
+</p>
+
+<hr>
+
+<p>
+
+<b>Estrogênio:</b>
+
+O estrogênio é como o camisa 10 do time.
+
+Ele organiza boa parte do corpo feminino.
+
+</p>
+
+<p>
+
+Nos ossos, funciona como a preparação física do clube.
+
+No coração, ajuda na defesa do time.
+
+Já no humor e memória, mantém o elenco motivado e descansado.
+
+</p>
+
+<p>
+
+Os tipos de estrogênio podem ser comparados a jogadores em fases diferentes da carreira:
+
+</p>
+
+<ul>
+
+<li><b>Estradiol:</b> o craque no auge (Neymar no Barcelona 2015/2016).</li>
+
+<li><b>Estrona:</b> um veterano experiente.</li>
+
+<li><b>Estriol:</b> o jogador especial da temporada (KJ com seus 21 gols no Brasileirão ano passado).</li>
+
+</ul>
+
+<hr>
+
+<p>
+
+<b>Progesterona:</b>
+
+A progesterona é como a zaga organizando a defesa depois que o time faz um gol.
+
+</p>
+
+<p>
+
+Ela mantém o “resultado seguro”, preparando o útero e deixando tudo estável para uma possível gravidez.
+
+</p>
+
+<p>
+
+Também ajuda o corpo a descansar e se recuperar, como o pós-jogo de um time.
+
+</p>
+
+<hr>
+
+        </div>
+<div class="botao-quiz"> <button onclick="irQuiz('quiz-reproducao')"> Ir para as perguntas </button> </div>
+        <!-- QUIZ -->
+
+<div class="quiz" id="quiz-reproducao" style="display:none;">
+
+            <h3>
+
+                Perguntas
+
+            </h3>
+
+            <!-- PERGUNTA 1 -->
+
+            <p>
+
+                Quanto tempo o ciclo menstrual dura em média?
+
+            </p>
+
+            <input
+
+                type="text"
+
+                id="r1"
+
+                placeholder="Resposta">
+
+            <button onclick="corrigir('r1', 'rr1', ['28'])">
+
+                Corrigir
+
+            </button>
+
+            <p id="rr1"></p>
+
+            <!-- PERGUNTA 2 -->
+
+            <p>
+
+                Qual hormônio desencadeia a ovulação?
+
+            </p>
+
+            <input
+
+                type="text"
+
+                id="r2"
+
+                placeholder="Resposta">
+
+            <button onclick="corrigir('r2', 'rr2', ['lh'])">
+
+                Corrigir
+
+            </button>
+
+            <p id="rr2"></p>
+
+            <!-- PERGUNTA 3 -->
+
+            <p>
+
+                Qual hormônio ajuda a preparar o útero?
+
+            </p>
+
+            <input
+
+                type="text"
+
+                id="r3"
+
+                placeholder="Resposta">
+
+            <button onclick="corrigir('r3', 'rr3', ['progesterona'])">
+
+               Corrigir
+
+            </button>
+
+            <p id="rr3"></p>
+
+        </div>
+    </div>
+
+    </section>
+<script>
+function irQuiz(id){
+
+    let quiz = document.getElementById(id);
+
+    quiz.style.display = "block";
+
+    setTimeout(() => {
+        quiz.scrollIntoView({
+            behavior: "smooth",
+            block: "start"
+        });
+    }, 50);
+
+}
+</script>
+
+
+    <script>
+
+        function abrir(id){
+
+            let secoes =
+
+            document.querySelectorAll(".conteudo");
+
+            secoes.forEach(secao => {
+
+                secao.style.display = "none";
+
+            });
+
+            document
+
+            .getElementById(id)
+
+            .style.display = "block";
+
+        }
+
+        function corrigir(
+
+            inputId,
+
+            resultadoId,
+
+            respostasCorretas
+
+        ){
+
+            let resposta =
+
+            document
+
+            .getElementById(inputId)
+
+            .value
+
+            .toLowerCase();
+
+            let resultado =
+
+            document
+
+            .getElementById(resultadoId);
+
+            let acertou = true;
+
+            respostasCorretas.forEach(item => {
+
+                if(
+
+                    !resposta.includes(item)
+
+                ){
+
+                    acertou = false;
+
+                }
+
+            });
+
+            if(acertou){
+
+                resultado.innerHTML =
+
+                "Acertou";
+
+                resultado.style.color =
+
+                "#22c55e";
+
+            }
+
+            else{
+
+                resultado.innerHTML =
+
+                "mds, q burro";
+
+                resultado.style.color =
+
+                "#ef4444";
+
+            }
+
+        }
+
+    </script>
+
+</body>
+
+</html>
